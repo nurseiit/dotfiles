@@ -1,0 +1,27 @@
+# Runtime and machine state in managed areas
+.config/fish/fish_variables
+.config/fish/conf.d/*.bak
+.config/nvim/.git
+.config/nvim/.claude
+.omp/agent/.git
+.omp/agent/models.yml
+.omp/agent/*.db
+.omp/agent/*.db-*
+.omp/agent/*.lock
+.omp/agent/blobs
+.omp/agent/cache
+.omp/agent/custom-session-files
+.omp/agent/predict
+.omp/agent/sessions
+.omp/agent/terminal-sessions
+.omp/agent/kimi-device-id
+.omp/agent/codex-client-version.json
+.omp/agent/last-changelog-version
+.omp/cache
+.omp/debug
+.omp/install-id
+.omp/logs
+.omp/natives
+.omp/puppeteer
+.omp/run
+.omp/update

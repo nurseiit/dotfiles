@@ -1,0 +1,18 @@
+# Runtime databases and locks
+*.db
+*.db-*
+*.db.lock
+*.lock
+
+# Local state and caches
+blobs/
+cache/
+custom-session-files/
+predict/
+sessions/
+terminal-sessions/
+
+# Device and client metadata
+kimi-device-id
+codex-client-version.json
+last-changelog-version

@@ -1,0 +1,28 @@
+modelRoles:
+  default: openrouter/deepseek/deepseek-v4.1-flash-1214:high
+symbolPreset: nerd
+composer:
+  shape: band
+theme:
+  dark: titanium
+  light: light
+update:
+  auto: false
+setupVersion: 3
+hideThinkingBlock: true
+edit:
+  mode: hashline
+bash:
+  enabled: true
+astGrep:
+  enabled: true
+statusLine:
+  preset: custom
+  leftSegments:
+    - model
+    - status
+  rightSegments:
+    - cost
+    - token_rate
+  showHookStatus: false
+  separator: none

@@ -1,0 +1,43 @@
+source ~/.config/fish/alias.fish
+test -f /usr/share/bazzite-cli/bling.fish && source /usr/share/bazzite-cli/bling.fish
+test -r ~/.cargo/env.fish && source ~/.cargo/env.fish
+
+# PATH entries previously stored in universal fish_variables
+fish_add_path --path --move $HOME/.local/bin $HOME/.opencode/bin $HOME/.bun/bin $HOME/Dev/apps/bin
+
+# Fish syntax highlighting
+set -g fish_color_autosuggestion '555'  'brblack'
+set -g fish_color_cancel -r
+set -g fish_color_command --bold
+set -g fish_color_comment red
+set -g fish_color_cwd green
+set -g fish_color_cwd_root red
+set -g fish_color_end brmagenta
+set -g fish_color_error brred
+set -g fish_color_escape 'bryellow'  '--bold'
+set -g fish_color_history_current --bold
+set -g fish_color_host normal
+set -g fish_color_match --background=brblue
+set -g fish_color_normal normal
+set -g fish_color_operator bryellow
+set -g fish_color_param cyan
+set -g fish_color_quote yellow
+set -g fish_color_redirection brblue
+set -g fish_color_search_match 'bryellow'  '--background=brblack'
+set -g fish_color_selection 'white'  '--bold'  '--background=brblack'
+set -g fish_color_user brgreen
+set -g fish_color_valid_path --underline
+
+# Disable default greeting
+set -g fish_greeting
+
+starship init fish | source
+
+
+# BEGIN opam configuration
+# This is useful if you're using opam as it adds:
+#   - the correct directories to the PATH
+#   - auto-completion for the opam binary
+# This section can be safely removed at any time if needed.
+test -r '{{ .chezmoi.homeDir }}/.opam/opam-init/init.fish' && source '{{ .chezmoi.homeDir }}/.opam/opam-init/init.fish' > /dev/null 2> /dev/null; or true
+# END opam configuration
