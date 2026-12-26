@@ -1,3 +1,6 @@
+# Repo metadata, not managed to $HOME
+README.md
+
 # Runtime and machine state in managed areas
 .config/fish/fish_variables
 .config/fish/conf.d/*.bak
